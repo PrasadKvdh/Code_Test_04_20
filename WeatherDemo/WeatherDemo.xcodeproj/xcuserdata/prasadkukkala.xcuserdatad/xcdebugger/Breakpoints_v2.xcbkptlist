@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "06868BA0-C131-48DC-B052-3EB410C5BDBA"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A4F85506-CC3C-4C50-BECC-C9F6B7279A6E"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "WeatherDemo/AppDelegate.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "18"
+            endingLineNumber = "18"
+            landmarkName = "application(_:configurationForConnecting:options:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "014448F9-316D-4BDC-8080-D8AE2FDF1574"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "WeatherDemo/Search/SearchGeoService.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "27"
+            endingLineNumber = "27"
+            landmarkName = "fetchGeoData(searchString:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "014448F9-316D-4BDC-8080-D8AE2FDF1574 - 9af2352510262d7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for WeatherDemo.SearchGeoService.fetchGeoData(searchString: Swift.String) async throws -&gt; Swift.Result&lt;WeatherDemo.GeoResponse, WeatherDemo.NetworkError&gt;"
+                  moduleName = "WeatherDemo.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/prasadkukkala/Documents/GitHub/Code_Test/WeatherDemo/WeatherDemo/Search/SearchGeoService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "27"
+                  endingLineNumber = "27">
+               </Location>
+               <Location
+                  uuid = "014448F9-316D-4BDC-8080-D8AE2FDF1574 - e23203d1dd987ae2"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for WeatherDemo.SearchGeoService.fetchGeoData(searchString: Swift.String) async throws -&gt; Swift.Result&lt;WeatherDemo.GeoResponse, WeatherDemo.NetworkError&gt;"
+                  moduleName = "WeatherDemo.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/prasadkukkala/Documents/GitHub/Code_Test/WeatherDemo/WeatherDemo/Search/SearchGeoService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "27"
+                  endingLineNumber = "27">
+               </Location>
+               <Location
+                  uuid = "014448F9-316D-4BDC-8080-D8AE2FDF1574 - 95dd74ffcf6526d5"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for WeatherDemo.SearchGeoService.fetchGeoData(searchString: Swift.String) async throws -&gt; Swift.Result&lt;WeatherDemo.GeoResponse, WeatherDemo.NetworkError&gt;"
+                  moduleName = "WeatherDemo.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/prasadkukkala/Documents/GitHub/Code_Test/WeatherDemo/WeatherDemo/Search/SearchGeoService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "27"
+                  endingLineNumber = "27">
+               </Location>
+               <Location
+                  uuid = "014448F9-316D-4BDC-8080-D8AE2FDF1574 - 6c129e29384878da"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for WeatherDemo.SearchGeoService.fetchGeoData(searchString: Swift.String) async throws -&gt; Swift.Result&lt;WeatherDemo.GeoResponse, WeatherDemo.NetworkError&gt;"
+                  moduleName = "WeatherDemo.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/prasadkukkala/Documents/GitHub/Code_Test/WeatherDemo/WeatherDemo/Search/SearchGeoService.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "27"
+                  endingLineNumber = "27">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "E6E9393D-2981-4085-A9AE-CD2E1E3AF7A4"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "WeatherDemoTests/SearchGeoTests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "51"
+            endingLineNumber = "51"
+            landmarkName = "testViewModelSuccessResult()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
